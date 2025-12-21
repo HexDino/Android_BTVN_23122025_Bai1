@@ -20,135 +20,124 @@
 15-->[androidx.core:core:1.10.1] C:\Users\ASUS\.gradle\caches\8.13\transforms\cc1c4cd3c8f6e3519878cac8de8628f5\transformed\core-1.10.1\AndroidManifest.xml:26:22-94
 16
 17    <application
-17-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:5:5-38:19
+17-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_BTTL\app\src\main\AndroidManifest.xml:5:5-24:19
 18        android:allowBackup="true"
-18-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:6:9-35
+18-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_BTTL\app\src\main\AndroidManifest.xml:6:9-35
 19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
 19-->[androidx.core:core:1.10.1] C:\Users\ASUS\.gradle\caches\8.13\transforms\cc1c4cd3c8f6e3519878cac8de8628f5\transformed\core-1.10.1\AndroidManifest.xml:28:18-86
 20        android:debuggable="true"
 21        android:extractNativeLibs="false"
 22        android:icon="@android:drawable/sym_def_app_icon"
-22-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:7:9-58
+22-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_BTTL\app\src\main\AndroidManifest.xml:7:9-58
 23        android:label="@string/app_name"
-23-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:8:9-41
+23-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_BTTL\app\src\main\AndroidManifest.xml:8:9-41
 24        android:roundIcon="@android:drawable/sym_def_app_icon"
-24-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:9:9-63
+24-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_BTTL\app\src\main\AndroidManifest.xml:9:9-63
 25        android:supportsRtl="true"
-25-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:10:9-35
+25-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_BTTL\app\src\main\AndroidManifest.xml:10:9-35
 26        android:testOnly="true"
 27        android:theme="@style/Theme.AppCompat.Light.DarkActionBar" >
-27-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:11:9-67
+27-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_BTTL\app\src\main\AndroidManifest.xml:11:9-67
 28
-29        <!-- Main Activity - Danh sách sinh viên -->
+29        <!-- Main Activity - Chứa NavHostFragment -->
 30        <activity
-30-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:14:9-22:20
+30-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_BTTL\app\src\main\AndroidManifest.xml:14:9-22:20
 31            android:name="com.example.studentmanagerplus.MainActivity"
-31-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:15:13-41
+31-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_BTTL\app\src\main\AndroidManifest.xml:15:13-41
 32            android:exported="true"
-32-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:16:13-36
+32-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_BTTL\app\src\main\AndroidManifest.xml:16:13-36
 33            android:label="@string/app_name" >
-33-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:17:13-45
+33-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_BTTL\app\src\main\AndroidManifest.xml:17:13-45
 34            <intent-filter>
-34-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:18:13-21:29
+34-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_BTTL\app\src\main\AndroidManifest.xml:18:13-21:29
 35                <action android:name="android.intent.action.MAIN" />
-35-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:19:17-69
-35-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:19:25-66
+35-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_BTTL\app\src\main\AndroidManifest.xml:19:17-69
+35-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_BTTL\app\src\main\AndroidManifest.xml:19:25-66
 36
 37                <category android:name="android.intent.category.LAUNCHER" />
-37-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:20:17-77
-37-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:20:27-74
+37-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_BTTL\app\src\main\AndroidManifest.xml:20:17-77
+37-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_BTTL\app\src\main\AndroidManifest.xml:20:27-74
 38            </intent-filter>
 39        </activity>
 40
-41        <!-- Add Student Activity - Thêm sinh viên -->
-42        <activity
-42-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:25:9-29:57
-43            android:name="com.example.studentmanagerplus.AddStudentActivity"
-43-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:26:13-47
-44            android:exported="false"
-44-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:27:13-37
-45            android:label="Thêm Sinh Viên"
-45-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:28:13-43
-46            android:parentActivityName="com.example.studentmanagerplus.MainActivity" />
-46-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:29:13-55
-47
-48        <!-- Student Detail Activity - Chi tiết và cập nhật -->
-49        <activity
-49-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:32:9-36:57
-50            android:name="com.example.studentmanagerplus.StudentDetailActivity"
-50-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:33:13-50
-51            android:exported="false"
-51-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:34:13-37
-52            android:label="Chi Tiết Sinh Viên"
-52-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:35:13-47
-53            android:parentActivityName="com.example.studentmanagerplus.MainActivity" />
-53-->C:\Users\ASUS\AndroidStudioProjects\Caculator\Android_w8_ex4\app\src\main\AndroidManifest.xml:36:13-55
-54
-55        <provider
-55-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\65016f3977a9d9b3e2c5d984fe437e91\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
-56            android:name="androidx.startup.InitializationProvider"
-56-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\65016f3977a9d9b3e2c5d984fe437e91\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
-57            android:authorities="com.example.studentmanagerplus.androidx-startup"
-57-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\65016f3977a9d9b3e2c5d984fe437e91\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
-58            android:exported="false" >
-58-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\65016f3977a9d9b3e2c5d984fe437e91\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
-59            <meta-data
-59-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\65016f3977a9d9b3e2c5d984fe437e91\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
-60                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-60-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\65016f3977a9d9b3e2c5d984fe437e91\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
-61                android:value="androidx.startup" />
-61-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\65016f3977a9d9b3e2c5d984fe437e91\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
-62            <meta-data
-62-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\ASUS\.gradle\caches\8.13\transforms\ce82cd275eaea912a3a837cf766fb171\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
-63                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-63-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\ASUS\.gradle\caches\8.13\transforms\ce82cd275eaea912a3a837cf766fb171\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
-64                android:value="androidx.startup" />
-64-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\ASUS\.gradle\caches\8.13\transforms\ce82cd275eaea912a3a837cf766fb171\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
-65            <meta-data
-65-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
-66                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-66-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
-67                android:value="androidx.startup" />
-67-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
-68        </provider>
-69
-70        <receiver
-70-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
-71            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-71-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
-72            android:directBootAware="false"
-72-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
-73            android:enabled="true"
-73-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
-74            android:exported="true"
-74-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
-75            android:permission="android.permission.DUMP" >
-75-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
-76            <intent-filter>
-76-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
-77                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-77-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
-77-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
-78            </intent-filter>
-79            <intent-filter>
-79-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
-80                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-80-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
-80-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
-81            </intent-filter>
-82            <intent-filter>
-82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
-83                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-83-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
-83-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
-84            </intent-filter>
-85            <intent-filter>
-85-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
-86                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
-86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
-87            </intent-filter>
-88        </receiver>
-89    </application>
-90
-91</manifest>
+41        <provider
+41-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\65016f3977a9d9b3e2c5d984fe437e91\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+42            android:name="androidx.startup.InitializationProvider"
+42-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\65016f3977a9d9b3e2c5d984fe437e91\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+43            android:authorities="com.example.studentmanagerplus.androidx-startup"
+43-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\65016f3977a9d9b3e2c5d984fe437e91\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+44            android:exported="false" >
+44-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\65016f3977a9d9b3e2c5d984fe437e91\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+45            <meta-data
+45-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\65016f3977a9d9b3e2c5d984fe437e91\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+46                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+46-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\65016f3977a9d9b3e2c5d984fe437e91\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+47                android:value="androidx.startup" />
+47-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\65016f3977a9d9b3e2c5d984fe437e91\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+48            <meta-data
+48-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ASUS\.gradle\caches\8.13\transforms\b1890f1bb10cb7fe46593c104b38374e\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+49                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+49-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ASUS\.gradle\caches\8.13\transforms\b1890f1bb10cb7fe46593c104b38374e\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+50                android:value="androidx.startup" />
+50-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ASUS\.gradle\caches\8.13\transforms\b1890f1bb10cb7fe46593c104b38374e\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+51            <meta-data
+51-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+52                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+52-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+53                android:value="androidx.startup" />
+53-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+54        </provider>
+55
+56        <uses-library
+56-->[androidx.window:window:1.0.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\e219d8b1468711a0833b733d5e1777f5\transformed\window-1.0.0\AndroidManifest.xml:25:9-27:40
+57            android:name="androidx.window.extensions"
+57-->[androidx.window:window:1.0.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\e219d8b1468711a0833b733d5e1777f5\transformed\window-1.0.0\AndroidManifest.xml:26:13-54
+58            android:required="false" />
+58-->[androidx.window:window:1.0.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\e219d8b1468711a0833b733d5e1777f5\transformed\window-1.0.0\AndroidManifest.xml:27:13-37
+59        <uses-library
+59-->[androidx.window:window:1.0.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\e219d8b1468711a0833b733d5e1777f5\transformed\window-1.0.0\AndroidManifest.xml:28:9-30:40
+60            android:name="androidx.window.sidecar"
+60-->[androidx.window:window:1.0.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\e219d8b1468711a0833b733d5e1777f5\transformed\window-1.0.0\AndroidManifest.xml:29:13-51
+61            android:required="false" />
+61-->[androidx.window:window:1.0.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\e219d8b1468711a0833b733d5e1777f5\transformed\window-1.0.0\AndroidManifest.xml:30:13-37
+62
+63        <receiver
+63-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+64            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+64-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+65            android:directBootAware="false"
+65-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+66            android:enabled="true"
+66-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+67            android:exported="true"
+67-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+68            android:permission="android.permission.DUMP" >
+68-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+69            <intent-filter>
+69-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+70                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+70-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+70-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+71            </intent-filter>
+72            <intent-filter>
+72-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+73                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+73-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+73-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+74            </intent-filter>
+75            <intent-filter>
+75-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+76                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+76-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+76-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+77            </intent-filter>
+78            <intent-filter>
+78-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+79                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+79-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+79-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ASUS\.gradle\caches\8.13\transforms\699331f9a26da5447eae239d71468da6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+80            </intent-filter>
+81        </receiver>
+82    </application>
+83
+84</manifest>

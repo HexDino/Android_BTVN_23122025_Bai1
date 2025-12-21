@@ -26,7 +26,7 @@
         android:testOnly="true"
         android:theme="@style/Theme.AppCompat.Light.DarkActionBar" >
 
-        <!-- Main Activity - Danh sách sinh viên -->
+        <!-- Main Activity - Chứa NavHostFragment -->
         <activity
             android:name="com.example.studentmanagerplus.MainActivity"
             android:exported="true"
@@ -37,20 +37,6 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-
-        <!-- Add Student Activity - Thêm sinh viên -->
-        <activity
-            android:name="com.example.studentmanagerplus.AddStudentActivity"
-            android:exported="false"
-            android:label="Thêm Sinh Viên"
-            android:parentActivityName="com.example.studentmanagerplus.MainActivity" />
-
-        <!-- Student Detail Activity - Chi tiết và cập nhật -->
-        <activity
-            android:name="com.example.studentmanagerplus.StudentDetailActivity"
-            android:exported="false"
-            android:label="Chi Tiết Sinh Viên"
-            android:parentActivityName="com.example.studentmanagerplus.MainActivity" />
 
         <provider
             android:name="androidx.startup.InitializationProvider"
@@ -66,6 +52,13 @@
                 android:name="androidx.profileinstaller.ProfileInstallerInitializer"
                 android:value="androidx.startup" />
         </provider>
+
+        <uses-library
+            android:name="androidx.window.extensions"
+            android:required="false" />
+        <uses-library
+            android:name="androidx.window.sidecar"
+            android:required="false" />
 
         <receiver
             android:name="androidx.profileinstaller.ProfileInstallReceiver"

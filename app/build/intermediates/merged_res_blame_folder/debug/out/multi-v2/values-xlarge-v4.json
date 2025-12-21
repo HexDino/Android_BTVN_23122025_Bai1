@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.studentmanagerplus.app-mergeDebugResources-30:/values-xlarge-v4/values-xlarge-v4.xml",
+            "outputFile": "com.example.studentmanagerplus.app-mergeDebugResources-47:/values-xlarge-v4/values-xlarge-v4.xml",
             "map": [
                 {
                     "source": "C:\\Users\\ASUS\\.gradle\\caches\\8.13\\transforms\\ad71be936d70ef1f571a09f294a5000f\\transformed\\appcompat-1.6.1\\res\\values-xlarge-v4\\values-xlarge-v4.xml",

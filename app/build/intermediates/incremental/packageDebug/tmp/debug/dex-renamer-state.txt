@@ -1,7 +1,7 @@
-#Tue Dec 02 17:08:48 ICT 2025
-base.0=C\:\\Users\\ASUS\\AndroidStudioProjects\\Caculator\\Android_w8_ex4\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
-base.1=C\:\\Users\\ASUS\\AndroidStudioProjects\\Caculator\\Android_w8_ex4\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
-base.2=C\:\\Users\\ASUS\\AndroidStudioProjects\\Caculator\\Android_w8_ex4\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\2\\classes.dex
+#Sun Dec 21 21:49:42 ICT 2025
+base.0=C\:\\Users\\ASUS\\AndroidStudioProjects\\Caculator\\Android_BTTL\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
+base.1=C\:\\Users\\ASUS\\AndroidStudioProjects\\Caculator\\Android_BTTL\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
+base.2=C\:\\Users\\ASUS\\AndroidStudioProjects\\Caculator\\Android_BTTL\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\2\\classes.dex
 path.0=classes.dex
 path.1=0/classes.dex
 path.2=2/classes.dex

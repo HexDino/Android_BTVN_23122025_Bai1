@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.example.studentmanagerplus.app-debug-52:/layout_item_student.xml.flat",
+        "source": "com.example.studentmanagerplus.app-main-54:/layout/item_student.xml"
+    },
+    {
+        "merged": "com.example.studentmanagerplus.app-debug-52:/layout_fragment_add_student.xml.flat",
+        "source": "com.example.studentmanagerplus.app-main-54:/layout/fragment_add_student.xml"
+    },
+    {
+        "merged": "com.example.studentmanagerplus.app-debug-52:/layout_fragment_student_list.xml.flat",
+        "source": "com.example.studentmanagerplus.app-main-54:/layout/fragment_student_list.xml"
+    },
+    {
+        "merged": "com.example.studentmanagerplus.app-debug-52:/layout_fragment_update_student.xml.flat",
+        "source": "com.example.studentmanagerplus.app-main-54:/layout/fragment_update_student.xml"
+    },
+    {
+        "merged": "com.example.studentmanagerplus.app-debug-52:/menu_menu_main.xml.flat",
+        "source": "com.example.studentmanagerplus.app-main-54:/menu/menu_main.xml"
+    },
+    {
+        "merged": "com.example.studentmanagerplus.app-debug-52:/layout_activity_main.xml.flat",
+        "source": "com.example.studentmanagerplus.app-main-54:/layout/activity_main.xml"
+    }
+]

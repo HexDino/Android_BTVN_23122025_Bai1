@@ -1,5 +1,10 @@
 R_DEF: Internal format may change without notice
 local
+id action_add_to_list
+id action_list_to_add
+id action_list_to_update
+id action_update_to_list
+id addStudentFragment
 id btnCancel
 id btnSave
 id btnUpdate
@@ -8,12 +13,18 @@ id etStudentId
 id etStudentName
 id etStudentPhone
 id menu_add_student
+id nav_graph
+id nav_host_fragment
 id rvStudents
+id studentListFragment
 id tvStudentId
 id tvStudentName
-layout activity_add_student
+id updateStudentFragment
 layout activity_main
-layout activity_student_detail
+layout fragment_add_student
+layout fragment_student_list
+layout fragment_update_student
 layout item_student
 menu menu_main
+navigation nav_graph
 string app_name

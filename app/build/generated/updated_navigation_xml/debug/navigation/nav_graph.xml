@@ -1,0 +1,58 @@
+<navigation
+xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:id="@+id/nav_graph"
+app:startDestination="@id/studentListFragment" >
+
+<!-- Fragment Danh sách sinh viên -->
+<fragment
+    android:id="@+id/studentListFragment"
+    android:name="com.example.studentmanagerplus.StudentListFragment"
+    android:label="Danh Sách Sinh Viên"
+    tools:layout="@layout/fragment_student_list" >
+
+    <!-- Chuyển đến trang Thêm sinh viên -->
+    <action
+        android:id="@+id/action_list_to_add"
+        app:destination="@id/addStudentFragment" />
+
+    <!-- Chuyển đến trang Cập nhật sinh viên -->
+    <action
+        android:id="@+id/action_list_to_update"
+        app:destination="@id/updateStudentFragment" />
+
+</fragment>
+
+<!-- Fragment Thêm sinh viên -->
+<fragment
+    android:id="@+id/addStudentFragment"
+    android:name="com.example.studentmanagerplus.AddStudentFragment"
+    android:label="Thêm Sinh Viên"
+    tools:layout="@layout/fragment_add_student" >
+
+    <!-- Quay lại danh sách -->
+    <action
+        android:id="@+id/action_add_to_list"
+        app:destination="@id/studentListFragment"
+        app:popUpTo="@id/studentListFragment"
+        app:popUpToInclusive="true" />
+
+</fragment>
+
+<!-- Fragment Cập nhật sinh viên -->
+<fragment
+    android:id="@+id/updateStudentFragment"
+    android:name="com.example.studentmanagerplus.UpdateStudentFragment"
+    android:label="Cập Nhật Sinh Viên"
+    tools:layout="@layout/fragment_update_student" >
+
+    <!-- Quay lại danh sách -->
+    <action
+        android:id="@+id/action_update_to_list"
+        app:destination="@id/studentListFragment"
+        app:popUpTo="@id/studentListFragment"
+        app:popUpToInclusive="true" />
+
+</fragment>
+</navigation>

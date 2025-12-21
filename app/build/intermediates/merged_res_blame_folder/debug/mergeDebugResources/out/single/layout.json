@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.studentmanagerplus.app-mergeDebugResources-51:/layout/fragment_add_student.xml",
+        "source": "com.example.studentmanagerplus.app-main-54:/layout/fragment_add_student.xml"
+    },
+    {
+        "merged": "com.example.studentmanagerplus.app-mergeDebugResources-51:/layout/fragment_update_student.xml",
+        "source": "com.example.studentmanagerplus.app-main-54:/layout/fragment_update_student.xml"
+    }
+]

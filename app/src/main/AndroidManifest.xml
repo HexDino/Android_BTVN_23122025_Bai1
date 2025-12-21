@@ -10,7 +10,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.AppCompat.Light.DarkActionBar">
         
-        <!-- Main Activity - Danh sách sinh viên -->
+        <!-- Main Activity - Chứa NavHostFragment -->
         <activity
             android:name=".MainActivity"
             android:exported="true"
@@ -20,22 +20,7 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        
-        <!-- Add Student Activity - Thêm sinh viên -->
-        <activity
-            android:name=".AddStudentActivity"
-            android:exported="false"
-            android:label="Thêm Sinh Viên"
-            android:parentActivityName=".MainActivity"/>
-        
-        <!-- Student Detail Activity - Chi tiết và cập nhật -->
-        <activity
-            android:name=".StudentDetailActivity"
-            android:exported="false"
-            android:label="Chi Tiết Sinh Viên"
-            android:parentActivityName=".MainActivity"/>
             
     </application>
 
 </manifest>
-
